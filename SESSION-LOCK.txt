@@ -1,5 +1,5 @@
-status=active
+status=free
 holder=MichaelGurevich
 machine=LAPTOP-3TSQCQE1
-since=2026-12-19 20:54:11
-note=playing
+since=2026-12-19 21:14:30
+note=released
